@@ -1,6 +1,6 @@
 ---
 name: improve-claude-md
-description: improve a CLAUDE.md file using <important if> blocks to improve instruction adherence
+description: Improve a CLAUDE.md file using <important if> blocks to improve instruction adherence. Use when the user asks to improve, restructure, or trim a CLAUDE.md.
 ---
 
 Read [Son compatibility](SON-COMPATIBILITY.md) before following this skill.

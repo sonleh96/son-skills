@@ -30,7 +30,7 @@ The global rules refer to `model-policy.md`, `agent-memory.md`, and `cross-harne
 Bring your intended versions when setting up another machine.
 This command does not copy those files, model catalogs, authentication, application settings, memory, or hooks.
 It does not install the separate Claude Code `unslop-cc` skill.
-Use an installed repo-scoped `unslop` as the shared instructions allow, or bring your personal Claude writing skill.
+The Codex and Cursor addenda name `unslop`; for Claude Code, bring your personal writing skill.
 Missing files do not authorize guessed model assignments or fabricated memory.
 
 Use `/setup-son-skills` in Claude Code or `$setup-son-skills` in Codex to check that machine's available models.

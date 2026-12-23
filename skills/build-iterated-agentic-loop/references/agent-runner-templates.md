@@ -83,7 +83,7 @@ Secret: provider-specific, commonly `ANTHROPIC_API_KEY` or `OPENAI_API_KEY`.
   run: |
     opencode run "$PROMPT" \
       --dir "$GITHUB_WORKSPACE" \
-      --model anthropic/claude-sonnet-4-5 \
+      --model anthropic/claude-sonnet-5-6 \
       --format json \
       --dangerously-skip-permissions \
       2>&1 | tee /tmp/agent-output.txt
@@ -118,7 +118,7 @@ Secret: usually `ANTHROPIC_API_KEY` for Anthropic-backed runs.
   run: |
     bunx @humanlayer/cli@latest codelayer \
       --provider anthropic \
-      --model claude-opus-4-8 \
+      --model claude-opus-5-6 \
       --thinking high \
       --prompt "$PROMPT" \
       2>&1 | tee /tmp/agent-output.txt
