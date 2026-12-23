@@ -1,6 +1,6 @@
 ---
 name: build-iterated-agentic-loop
-description: build a repo-local skill and install a matching iterated coding-agent GitHub Actions workflow, prompt, memory file, and reference templates
+description: Build a repo-local skill and install a matching iterated coding-agent GitHub Actions workflow, prompt, memory file, and reference templates. Use when the user wants a repeatable agent task to run as a scheduled or manually triggered coding-agent workflow that opens PRs.
 ---
 
 Read [Son compatibility](SON-COMPATIBILITY.md) before following this skill.

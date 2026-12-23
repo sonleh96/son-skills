@@ -54,7 +54,7 @@ Use end-to-end verification for user-visible behavior when proportionate and ava
 Keep evidence from the actual command, output, rendered result, or artifact.
 Never describe a planned check as passed.
 
-Apply the personal unslop skill to authored prose.
+Apply the personal unslop skill for the active harness (`unslop-cc` in Claude Code) to authored prose.
 Keep domain terminology in GLOSSARY.md and multiple-domain indexes in GLOSSARY-MAP.md.
 Preserve user changes, existing authority boundaries, and original skill invocation restrictions.
 Publish, send, merge, deploy, or delete only within the authority granted for this task.

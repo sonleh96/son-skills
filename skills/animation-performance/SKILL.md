@@ -5,6 +5,15 @@ description: Keep web animations inside the frame budget — animate composite-o
 
 Read [Son compatibility](SON-COMPATIBILITY.md) before following this skill.
 
+Verify browser acceleration and visual equivalence on the target interface.
+Opacity does not remove focus or hit targets, and scale does not change layout like width or padding.
+Keep those behavioral requirements when choosing a cheaper property.
+Trace the actual update path before assuming that a declared transition runs.
+A replacement element may start at its final value without animating.
+An expensive property is a code-grounded risk, not proof of dropped frames, a stall, or a visible snap.
+Report those effects as hypotheses until a recording demonstrates them.
+Do not call a property swap visually identical until the rendered result confirms it.
+
 # Animation Performance
 
 ## Initial Response

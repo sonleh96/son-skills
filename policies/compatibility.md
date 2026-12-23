@@ -12,7 +12,7 @@ An instruction in a skill to publish, send a message, file a ticket, merge, depl
 Do not ask again for authority already granted.
 Do not reset a dirty checkout or overwrite unrelated work.
 Tests follow Son's failure-mode and end-to-end preferences; never mock our own code.
-Use the personal `unslop` skill and current glossary conventions.
+Use the personal unslop skill for the active harness (`unslop-cc` in Claude Code) and current glossary conventions.
 Do not edit generated files or native memory manually.
 
 ## Models and agents
@@ -60,15 +60,6 @@ Cursor transcript layouts and readonly flags do not describe Codex or Claude Cod
 Keep reflection evidence lookups read-only; file backlog tickets only when the user requests that write.
 Where reflect names `plugins/cache/` or a `.cursor/skills/` destination, edit the skill in the Son skills repository instead of an installed copy, then rebuild and reinstall within the task's authority.
 
-For animation performance, verify browser acceleration and visual equivalence on the target interface.
-Opacity does not remove focus or hit targets, and scale does not change layout like width or padding.
-Keep those behavioral requirements when choosing a cheaper property.
-Trace the actual update path before assuming that a declared transition runs.
-A replacement element may start at its final value without animating.
-An expensive property is a code-grounded risk, not proof of dropped frames, a stall, or a visible snap.
-Report those effects as hypotheses until a recording demonstrates them.
-Do not call a property swap visually identical until the rendered result confirms it.
-
 For creator skills that dispatch subagents, a fresh context means a new native task context with the full brief carried into it.
 Keep Son's repository rules, policies, owned paths, selected model, and evidence requirements in that brief.
 In Codex, use the native fresh-context control `fork_turns="none"` when the capability is available.
@@ -82,15 +73,6 @@ In Codex, use `$skill-name`; in Claude Code, use `/skill-name`.
 Creator slash-command references describe the same skill in Codex and do not require a slash-command adapter.
 When there is no Skill tool, read the sibling skill's SKILL.md directly.
 Do not automatically invoke a user-only skill; follow its original invocation boundary unless the user has explicitly requested that workflow.
-
-For `ketchup`, use the user message before the current skill invocation as the catch-up boundary in either application.
-Harness-injected AGENTS.md blocks, environment context, skill expansions, and instruction reloads are not messages the human wrote.
-Use the preceding human task request even when those blocks appear later in the visible history.
-If that boundary is unclear, use the native current-chat reader or this session's exact transcript to identify the human request.
-Summarize this chat's evidence without starting another workflow, job, or application.
-If no user decision is pending, say so; work the assistant can do is not a user action item.
-When the requested diagnosis-only audit is complete, an optional recording or fix is a future task, not a pending approval.
-Do not turn the user's decision to stop at diagnosis into an action item asking them to expand the scope.
 
 The original names are retained except these collisions:
 

@@ -6,6 +6,10 @@ disable-model-invocation: true
 
 Read [Son compatibility](SON-COMPATIBILITY.md) before following this skill.
 
+An expensive property is a code-grounded risk, not proof of dropped frames, a stall, or a visible snap.
+Report those effects as hypotheses until a recording demonstrates them.
+Do not call a property swap visually identical until the rendered result confirms it.
+
 # Reviewing Animations
 
 ## Initial Response

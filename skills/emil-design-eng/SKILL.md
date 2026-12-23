@@ -1,6 +1,6 @@
 ---
 name: emil-design-eng
-description: This skill encodes Emil Kowalski's philosophy on UI polish, component design, animation decisions, and the invisible details that make software feel great.
+description: Emil Kowalski's design engineering philosophy on UI polish, component design, animation decisions, and the small details that make software feel right. Use when building or reviewing UI where polish or motion quality matters, or when the user asks for Emil's view.
 ---
 
 Read [Son compatibility](SON-COMPATIBILITY.md) before following this skill.

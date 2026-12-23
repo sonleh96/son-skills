@@ -500,7 +500,7 @@
       "name": "build-iterated-agentic-loop",
       "kind": "original",
       "category": "automation",
-      "description": "build a repo-local skill and install a matching iterated coding-agent GitHub Actions workflow, prompt, memory file, and reference templates",
+      "description": "Build a repo-local skill and install a matching iterated coding-agent GitHub Actions workflow, prompt, memory file, and reference templates. Use when the user wants a repeatable agent task to run as a scheduled or manually triggered coding-agent workflow that opens PRs.",
       "explicit_only": false,
       "sources": [
         {
@@ -740,7 +740,7 @@
       "name": "design-control-loop",
       "kind": "original",
       "category": "automation",
-      "description": "interview the user to design an agentic control loop (sensor, controller, actuator under disturbances) tailored to their codebase, then build it as locally-runnable components plus a scheduled coding-agent workflow",
+      "description": "Interview the user to design an agentic control loop (sensor, controller, actuator under disturbances) tailored to their codebase, then build it as locally runnable components plus a scheduled coding-agent workflow. Use when the user wants to drive a property of their codebase toward a target with small, reviewable changes on a schedule.",
       "explicit_only": false,
       "sources": [
         {
@@ -910,7 +910,7 @@
       "name": "emil-design-eng",
       "kind": "original",
       "category": "interface",
-      "description": "This skill encodes Emil Kowalski's philosophy on UI polish, component design, animation decisions, and the invisible details that make software feel great.",
+      "description": "Emil Kowalski's design engineering philosophy on UI polish, component design, animation decisions, and the small details that make software feel right. Use when building or reviewing UI where polish or motion quality matters, or when the user asks for Emil's view.",
       "explicit_only": false,
       "sources": [
         {
@@ -1355,7 +1355,7 @@
       "name": "improve-claude-md",
       "kind": "original",
       "category": "communication",
-      "description": "improve a CLAUDE.md file using <important if> blocks to improve instruction adherence",
+      "description": "Improve a CLAUDE.md file using <important if> blocks to improve instruction adherence. Use when the user asks to improve, restructure, or trim a CLAUDE.md.",
       "explicit_only": false,
       "sources": [
         {
@@ -1715,7 +1715,7 @@
       "name": "narrow-react-prop-types",
       "kind": "original",
       "category": "engineering",
-      "description": "narrow React component prop types to match live code paths",
+      "description": "Narrow React component prop types to match live code paths. Use when a component's props were widened for stories, mocks, tests, or demos and now allow states the live app never enters.",
       "explicit_only": false,
       "sources": [
         {

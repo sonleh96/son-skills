@@ -1,6 +1,6 @@
 ---
 name: narrow-react-prop-types
-description: narrow React component prop types to match live code paths
+description: Narrow React component prop types to match live code paths. Use when a component's props were widened for stories, mocks, tests, or demos and now allow states the live app never enters.
 ---
 
 Read [Son compatibility](SON-COMPATIBILITY.md) before following this skill.
